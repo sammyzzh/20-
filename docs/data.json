@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 16:10",
+  "updated_at": "2026-12-03 18:07",
   "trade_date": "2026-12-03",
   "sectors": [
     {
@@ -3751,9 +3751,9 @@
       "name": "AI应用",
       "ths_code": "309264",
       "status": "bullish",
-      "ma20": 770.77,
-      "close": 796.48,
-      "deviation": 3.34,
+      "ma20": 770.8,
+      "close": 797.14,
+      "deviation": 3.42,
       "stock_count": 50,
       "status_counts": {
         "above": 26,
@@ -3958,10 +3958,10 @@
           "code": "002152",
           "name": "广电运通",
           "status": "above",
-          "ma20": 8.472,
+          "ma20": 8.457,
           "close": 9.94,
           "change_pct": 9.96,
-          "deviation": 17.33,
+          "deviation": 17.54,
           "above_streak": 2,
           "below_streak": 0,
           "deviation_alert": null
@@ -4990,9 +4990,9 @@
         {
           "date": "2026-12-03",
           "open": 785.828,
-          "high": 800.771,
+          "high": 802.578,
           "low": 785.041,
-          "close": 796.476
+          "close": 797.143
         }
       ]
     },
