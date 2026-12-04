@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04 23:56",
-  "trade_date": "2026-12-04",
+  "updated_at": "2026-12-05 00:54",
+  "trade_date": "2026-12-05",
   "sectors": [
     {
       "name": "小金属",
@@ -2915,10 +2915,10 @@
           "code": "000333",
           "name": "美的集团",
           "status": "tangle",
-          "ma20": 91.875,
+          "ma20": 92.239,
           "close": 93.56,
           "change_pct": 3.58,
-          "deviation": 1.83,
+          "deviation": 1.43,
           "above_streak": 0,
           "below_streak": 0,
           "deviation_alert": null
@@ -5075,10 +5075,10 @@
           "code": "000333",
           "name": "美的集团",
           "status": "tangle",
-          "ma20": 91.875,
+          "ma20": 92.239,
           "close": 93.56,
           "change_pct": 3.58,
-          "deviation": 1.83,
+          "deviation": 1.43,
           "above_streak": 0,
           "below_streak": 0,
           "deviation_alert": null
@@ -5099,10 +5099,10 @@
           "code": "688629",
           "name": "华丰科技",
           "status": "above",
-          "ma20": 100.983,
+          "ma20": 101.085,
           "close": 147.2,
           "change_pct": 3.12,
-          "deviation": 45.77,
+          "deviation": 45.62,
           "above_streak": 18,
           "below_streak": 0,
           "deviation_alert": "warn"
