@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-04 20:57",
+  "updated_at": "2026-12-04 23:56",
   "trade_date": "2026-12-04",
   "sectors": [
     {
       "name": "小金属",
       "ths_code": "300809",
       "status": "tangle",
-      "ma20": 2762.67,
-      "close": 2806.13,
-      "deviation": 1.57,
+      "ma20": 2748.38,
+      "close": 2672.45,
+      "deviation": -2.76,
       "stock_count": 50,
       "status_counts": {
         "breakout_up": 2,
@@ -621,13 +621,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-07-23",
-          "open": 3191.425,
-          "high": 3284.223,
-          "low": 3183.97,
-          "close": 3280.547
-        },
         {
           "date": "2026-07-24",
           "open": 3222.883,
@@ -1250,16 +1243,23 @@
           "high": 2832.622,
           "low": 2768.637,
           "close": 2806.132
+        },
+        {
+          "date": "2026-12-04",
+          "open": 2814.688,
+          "high": 2815.891,
+          "low": 2672.409,
+          "close": 2672.45
         }
       ]
     },
     {
       "name": "算力",
       "ths_code": "308828",
-      "status": "bullish",
-      "ma20": 1825.09,
-      "close": 1953.71,
-      "deviation": 7.05,
+      "status": "tangle",
+      "ma20": 1825.03,
+      "close": 1877.1,
+      "deviation": 2.85,
       "stock_count": 50,
       "status_counts": {
         "above": 37,
@@ -1869,13 +1869,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-07-23",
-          "open": 1970.091,
-          "high": 2005.722,
-          "low": 1963.113,
-          "close": 1996.341
-        },
         {
           "date": "2026-07-24",
           "open": 1968.729,
@@ -2498,16 +2491,23 @@
           "high": 1972.35,
           "low": 1931.946,
           "close": 1953.708
+        },
+        {
+          "date": "2026-12-04",
+          "open": 1965.573,
+          "high": 1978.315,
+          "low": 1877.096,
+          "close": 1877.096
         }
       ]
     },
     {
       "name": "芯片",
       "ths_code": "301085",
-      "status": "bullish",
-      "ma20": 3932.74,
-      "close": 4193.13,
-      "deviation": 6.62,
+      "status": "tangle",
+      "ma20": 3930.58,
+      "close": 4005.33,
+      "deviation": 1.9,
       "stock_count": 50,
       "status_counts": {
         "above": 43,
@@ -3117,13 +3117,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-07-23",
-          "open": 4478.101,
-          "high": 4541.666,
-          "low": 4410.179,
-          "close": 4475.935
-        },
         {
           "date": "2026-07-24",
           "open": 4411.646,
@@ -3746,16 +3739,23 @@
           "high": 4235.134,
           "low": 4138.318,
           "close": 4193.13
+        },
+        {
+          "date": "2026-12-04",
+          "open": 4224.157,
+          "high": 4262.32,
+          "low": 4005.326,
+          "close": 4005.326
         }
       ]
     },
     {
       "name": "AI应用",
       "ths_code": "309264",
-      "status": "bullish",
-      "ma20": 770.8,
-      "close": 797.14,
-      "deviation": 3.42,
+      "status": "tangle",
+      "ma20": 768.56,
+      "close": 767.52,
+      "deviation": -0.13,
       "stock_count": 50,
       "status_counts": {
         "above": 32,
@@ -4365,13 +4365,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-07-23",
-          "open": 753.58,
-          "high": 763.04,
-          "low": 749.122,
-          "close": 762.912
-        },
         {
           "date": "2026-07-24",
           "open": 753.946,
@@ -4994,16 +4987,23 @@
           "high": 802.578,
           "low": 785.041,
           "close": 797.143
+        },
+        {
+          "date": "2026-12-04",
+          "open": 800.688,
+          "high": 806.436,
+          "low": 767.522,
+          "close": 767.522
         }
       ]
     },
     {
       "name": "人形机器人",
       "ths_code": "309119",
-      "status": "bullish",
-      "ma20": 2080.05,
-      "close": 2151.16,
-      "deviation": 3.42,
+      "status": "tangle",
+      "ma20": 2074.81,
+      "close": 2053.46,
+      "deviation": -1.03,
       "stock_count": 50,
       "status_counts": {
         "above": 25,
@@ -5075,10 +5075,10 @@
           "code": "000333",
           "name": "美的集团",
           "status": "tangle",
-          "ma20": 92.239,
+          "ma20": 91.875,
           "close": 93.56,
           "change_pct": 3.58,
-          "deviation": 1.43,
+          "deviation": 1.83,
           "above_streak": 0,
           "below_streak": 0,
           "deviation_alert": null
@@ -5099,10 +5099,10 @@
           "code": "688629",
           "name": "华丰科技",
           "status": "above",
-          "ma20": 101.085,
+          "ma20": 100.983,
           "close": 147.2,
           "change_pct": 3.12,
-          "deviation": 45.62,
+          "deviation": 45.77,
           "above_streak": 18,
           "below_streak": 0,
           "deviation_alert": "warn"
@@ -5613,13 +5613,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-07-23",
-          "open": 2138.417,
-          "high": 2167.49,
-          "low": 2128.204,
-          "close": 2163.776
-        },
         {
           "date": "2026-07-24",
           "open": 2132.613,
@@ -6242,6 +6235,13 @@
           "high": 2179.546,
           "low": 2137.362,
           "close": 2151.156
+        },
+        {
+          "date": "2026-12-04",
+          "open": 2159.092,
+          "high": 2192.982,
+          "low": 2053.461,
+          "close": 2053.461
         }
       ]
     },
