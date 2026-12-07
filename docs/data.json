@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 05:04",
+  "updated_at": "2026-12-08 05:45",
   "trade_date": "2026-12-08",
   "sectors": [
     {
@@ -4130,10 +4130,10 @@
           "code": "600763",
           "name": "通策医疗",
           "status": "tangle",
-          "ma20": 34.248,
+          "ma20": 34.496,
           "close": 34.16,
           "change_pct": 4.62,
-          "deviation": -0.26,
+          "deviation": -0.97,
           "above_streak": 0,
           "below_streak": 0,
           "deviation_alert": null
@@ -4142,10 +4142,10 @@
           "code": "605098",
           "name": "行动教育",
           "status": "breakout_up",
-          "ma20": 53.369,
+          "ma20": 53.569,
           "close": 56.02,
           "change_pct": 4.51,
-          "deviation": 4.97,
+          "deviation": 4.58,
           "above_streak": 1,
           "below_streak": 0,
           "deviation_alert": null
@@ -4195,7 +4195,7 @@
           "change_pct": 4.24,
           "deviation": -2.6,
           "above_streak": 0,
-          "below_streak": 13,
+          "below_streak": 14,
           "deviation_alert": null
         },
         {
@@ -4262,10 +4262,10 @@
           "code": "600998",
           "name": "九州通",
           "status": "tangle",
-          "ma20": 5.126,
+          "ma20": 5.19,
           "close": 5.23,
           "change_pct": 3.56,
-          "deviation": 2.04,
+          "deviation": 0.76,
           "above_streak": 0,
           "below_streak": 0,
           "deviation_alert": null
