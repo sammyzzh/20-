@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08 16:10",
-  "trade_date": "2026-12-08",
+  "updated_at": "2026-12-09 04:17",
+  "trade_date": "2026-12-09",
   "sectors": [
     {
       "name": "小金属",
@@ -1254,10 +1254,10 @@
     {
       "name": "算力",
       "ths_code": "308828",
-      "status": "tangle",
-      "ma20": 1822.5,
-      "close": 1833.72,
-      "deviation": 0.62,
+      "status": "bullish",
+      "ma20": 1820.31,
+      "close": 1890.05,
+      "deviation": 3.83,
       "stock_count": 50,
       "status_counts": {
         "breakout_up": 16,
@@ -1868,13 +1868,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-07-27",
-          "open": 1925.857,
-          "high": 2000.505,
-          "low": 1923.538,
-          "close": 2000.505
-        },
         {
           "date": "2026-07-28",
           "open": 1974.089,
@@ -2497,16 +2490,23 @@
           "high": 1894.531,
           "low": 1816.767,
           "close": 1833.721
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1829.827,
+          "high": 1892.9,
+          "low": 1798.352,
+          "close": 1890.052
         }
       ]
     },
     {
       "name": "芯片",
       "ths_code": "301085",
-      "status": "tangle",
-      "ma20": 3920.52,
-      "close": 3874.27,
-      "deviation": -1.18,
+      "status": "bullish",
+      "ma20": 3913.18,
+      "close": 4031.23,
+      "deviation": 3.02,
       "stock_count": 49,
       "status_counts": {
         "breakout_up": 24,
@@ -2807,10 +2807,10 @@
           "code": "603270",
           "name": "金帝股份",
           "status": "above",
-          "ma20": 25.556,
+          "ma20": 25.641,
           "close": 29.32,
           "change_pct": 10.02,
-          "deviation": 14.73,
+          "deviation": 14.35,
           "above_streak": 7,
           "below_streak": 0,
           "deviation_alert": null
@@ -3105,13 +3105,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-07-27",
-          "open": 4377.325,
-          "high": 4533.67,
-          "low": 4334.189,
-          "close": 4533.67
-        },
         {
           "date": "2026-07-28",
           "open": 4470.541,
@@ -3734,6 +3727,13 @@
           "high": 4025.138,
           "low": 3838.833,
           "close": 3874.27
+        },
+        {
+          "date": "2026-12-08",
+          "open": 3872.124,
+          "high": 4047.262,
+          "low": 3821.535,
+          "close": 4031.233
         }
       ]
     },
@@ -3741,13 +3741,13 @@
       "name": "AI应用",
       "ths_code": "309264",
       "status": "tangle",
-      "ma20": 765.9,
-      "close": 755.85,
-      "deviation": -1.31,
-      "stock_count": 49,
+      "ma20": 763.39,
+      "close": 780.01,
+      "deviation": 2.18,
+      "stock_count": 50,
       "status_counts": {
         "breakout_up": 16,
-        "above": 13,
+        "above": 14,
         "excluded": 9,
         "tangle": 11
       },
@@ -4053,6 +4053,18 @@
           "deviation_alert": null
         },
         {
+          "code": "002261",
+          "name": "拓维信息",
+          "status": "above",
+          "ma20": 24.812,
+          "close": 35.56,
+          "change_pct": 7.76,
+          "deviation": 43.31,
+          "above_streak": 8,
+          "below_streak": 0,
+          "deviation_alert": "warn"
+        },
+        {
           "code": "688619",
           "name": "罗普特",
           "status": "tangle",
@@ -4342,13 +4354,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-07-27",
-          "open": 735.623,
-          "high": 763.19,
-          "low": 733.817,
-          "close": 763.19
-        },
         {
           "date": "2026-07-28",
           "open": 756.38,
@@ -4971,16 +4976,23 @@
           "high": 775.912,
           "low": 750.851,
           "close": 755.85
+        },
+        {
+          "date": "2026-12-08",
+          "open": 755.266,
+          "high": 780.944,
+          "low": 746.412,
+          "close": 780.012
         }
       ]
     },
     {
       "name": "人形机器人",
       "ths_code": "309119",
-      "status": "bearish",
-      "ma20": 2064.98,
-      "close": 1995.99,
-      "deviation": -3.34,
+      "status": "tangle",
+      "ma20": 2056.13,
+      "close": 2088.62,
+      "deviation": 1.58,
       "stock_count": 50,
       "status_counts": {
         "breakout_up": 23,
@@ -5591,13 +5603,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-07-27",
-          "open": 2097.749,
-          "high": 2173.405,
-          "low": 2096.983,
-          "close": 2173.405
-        },
         {
           "date": "2026-07-28",
           "open": 2149.263,
@@ -6220,6 +6225,13 @@
           "high": 2069.788,
           "low": 1979.097,
           "close": 1995.993
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1997.11,
+          "high": 2093.39,
+          "low": 1976.522,
+          "close": 2088.621
         }
       ]
     },
@@ -6227,14 +6239,14 @@
       "name": "商业航天",
       "ths_code": "309130",
       "status": "tangle",
-      "ma20": 1761.11,
-      "close": 1711.82,
-      "deviation": -2.8,
-      "stock_count": 49,
+      "ma20": 1753.91,
+      "close": 1789.4,
+      "deviation": 2.02,
+      "stock_count": 50,
       "status_counts": {
         "breakout_up": 15,
         "above": 13,
-        "tangle": 18,
+        "tangle": 19,
         "excluded": 3
       },
       "stocks": [
@@ -6355,6 +6367,18 @@
           "change_pct": 10.63,
           "deviation": 13.25,
           "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "301522",
+          "name": "上大股份",
+          "status": "tangle",
+          "ma20": 16.916,
+          "close": 17.1,
+          "change_pct": 10.39,
+          "deviation": 1.09,
+          "above_streak": 0,
           "below_streak": 0,
           "deviation_alert": null
         },
@@ -6828,13 +6852,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-07-27",
-          "open": 1893.712,
-          "high": 1964.799,
-          "low": 1891.3,
-          "close": 1964.799
-        },
         {
           "date": "2026-07-28",
           "open": 1941.71,
@@ -7457,6 +7474,13 @@
           "high": 1780.372,
           "low": 1698.09,
           "close": 1711.82
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1710.001,
+          "high": 1789.51,
+          "low": 1695.656,
+          "close": 1789.401
         }
       ]
     }
@@ -7472,7 +7496,7 @@
       "ma20": 13.702
     },
     {
-      "sector": "算力",
+      "sector": "算力·AI应用",
       "code": "002261",
       "name": "拓维信息",
       "deviation": 43.31,
