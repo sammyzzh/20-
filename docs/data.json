@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-09 16:10",
-  "trade_date": "2026-12-09",
+  "updated_at": "2026-12-10 07:21",
+  "trade_date": "2026-12-10",
   "sectors": [
     {
       "name": "小金属",
       "ths_code": "300809",
       "status": "tangle",
-      "ma20": 2721.59,
-      "close": 2752.93,
-      "deviation": 1.15,
+      "ma20": 2707.24,
+      "close": 2718.01,
+      "deviation": 0.4,
       "stock_count": 50,
       "status_counts": {
         "tangle": 31,
@@ -619,13 +619,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-07-28",
-          "open": 3197.561,
-          "high": 3242.964,
-          "low": 3189.099,
-          "close": 3201.855
-        },
         {
           "date": "2026-07-29",
           "open": 3204.201,
@@ -1248,6 +1241,13 @@
           "high": 2754.322,
           "low": 2644.918,
           "close": 2752.925
+        },
+        {
+          "date": "2026-12-09",
+          "open": 2735.528,
+          "high": 2739.078,
+          "low": 2698.956,
+          "close": 2718.014
         }
       ]
     },
@@ -2503,10 +2503,10 @@
     {
       "name": "芯片",
       "ths_code": "301085",
-      "status": "bullish",
-      "ma20": 3913.18,
-      "close": 4031.23,
-      "deviation": 3.02,
+      "status": "tangle",
+      "ma20": 3899.86,
+      "close": 4005.12,
+      "deviation": 2.7,
       "stock_count": 50,
       "status_counts": {
         "above": 37,
@@ -3116,13 +3116,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-07-28",
-          "open": 4470.541,
-          "high": 4553.251,
-          "low": 4368.85,
-          "close": 4392.29
-        },
         {
           "date": "2026-07-29",
           "open": 4388.725,
@@ -3745,6 +3738,13 @@
           "high": 4047.262,
           "low": 3821.535,
           "close": 4031.233
+        },
+        {
+          "date": "2026-12-09",
+          "open": 4002.491,
+          "high": 4060.597,
+          "low": 3957.449,
+          "close": 4005.119
         }
       ]
     },
@@ -3752,9 +3752,9 @@
       "name": "AI应用",
       "ths_code": "309264",
       "status": "tangle",
-      "ma20": 763.39,
-      "close": 780.01,
-      "deviation": 2.18,
+      "ma20": 759.98,
+      "close": 770.03,
+      "deviation": 1.32,
       "stock_count": 50,
       "status_counts": {
         "above": 30,
@@ -4365,13 +4365,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-07-28",
-          "open": 756.38,
-          "high": 776.252,
-          "low": 756.219,
-          "close": 767.753
-        },
         {
           "date": "2026-07-29",
           "open": 769.459,
@@ -4994,6 +4987,13 @@
           "high": 780.944,
           "low": 746.412,
           "close": 780.012
+        },
+        {
+          "date": "2026-12-09",
+          "open": 775.847,
+          "high": 779.253,
+          "low": 762.634,
+          "close": 770.03
         }
       ]
     },
@@ -5001,9 +5001,9 @@
       "name": "人形机器人",
       "ths_code": "309119",
       "status": "tangle",
-      "ma20": 2056.13,
-      "close": 2088.62,
-      "deviation": 1.58,
+      "ma20": 2044.41,
+      "close": 2080.52,
+      "deviation": 1.77,
       "stock_count": 50,
       "status_counts": {
         "breakout_up": 15,
@@ -5159,10 +5159,10 @@
           "code": "603270",
           "name": "金帝股份",
           "status": "above",
-          "ma20": 25.78,
+          "ma20": 25.7,
           "close": 32.22,
           "change_pct": 9.89,
-          "deviation": 24.98,
+          "deviation": 25.37,
           "above_streak": 8,
           "below_streak": 0,
           "deviation_alert": null
@@ -5399,10 +5399,10 @@
           "code": "301550",
           "name": "斯菱智驱",
           "status": "above",
-          "ma20": 110.757,
+          "ma20": 110.737,
           "close": 125.78,
           "change_pct": 4.63,
-          "deviation": 13.56,
+          "deviation": 13.58,
           "above_streak": 8,
           "below_streak": 0,
           "deviation_alert": null
@@ -5613,13 +5613,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-07-28",
-          "open": 2149.263,
-          "high": 2191.635,
-          "low": 2130.855,
-          "close": 2140.226
-        },
         {
           "date": "2026-07-29",
           "open": 2141.182,
@@ -6242,6 +6235,13 @@
           "high": 2093.39,
           "low": 1976.522,
           "close": 2088.621
+        },
+        {
+          "date": "2026-12-09",
+          "open": 2073.835,
+          "high": 2107.21,
+          "low": 2058.402,
+          "close": 2080.523
         }
       ]
     },
@@ -6249,9 +6249,9 @@
       "name": "商业航天",
       "ths_code": "309130",
       "status": "tangle",
-      "ma20": 1753.91,
-      "close": 1789.4,
-      "deviation": 2.02,
+      "ma20": 1744.57,
+      "close": 1770.55,
+      "deviation": 1.49,
       "stock_count": 50,
       "status_counts": {
         "above": 25,
@@ -6861,13 +6861,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-07-28",
-          "open": 1941.71,
-          "high": 1970.003,
-          "low": 1917.594,
-          "close": 1926.193
-        },
         {
           "date": "2026-07-29",
           "open": 1926.604,
@@ -7490,6 +7483,13 @@
           "high": 1789.51,
           "low": 1695.656,
           "close": 1789.401
+        },
+        {
+          "date": "2026-12-09",
+          "open": 1780.809,
+          "high": 1795.132,
+          "low": 1750.478,
+          "close": 1770.546
         }
       ]
     }
