@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-16 16:10",
-  "trade_date": "2026-12-16",
+  "updated_at": "2026-12-17 02:52",
+  "trade_date": "2026-12-17",
   "sectors": [
     {
       "name": "小金属",
       "ths_code": "300809",
       "status": "tangle",
-      "ma20": 2688.79,
-      "close": 2751.3,
-      "deviation": 2.32,
+      "ma20": 2689.72,
+      "close": 2749.64,
+      "deviation": 2.23,
       "stock_count": 50,
       "status_counts": {
-        "breakout_up": 9,
-        "above": 17,
+        "breakout_up": 10,
+        "above": 16,
         "tangle": 21,
         "below_d2": 1,
         "excluded": 2
@@ -466,10 +466,10 @@
           "code": "000962",
           "name": "东方钽业",
           "status": "above",
-          "ma20": 33.701,
+          "ma20": 33.705,
           "close": 35.17,
           "change_pct": 0.63,
-          "deviation": 4.36,
+          "deviation": 4.35,
           "above_streak": 7,
           "below_streak": 0,
           "deviation_alert": null
@@ -501,12 +501,12 @@
         {
           "code": "688077",
           "name": "大地熊",
-          "status": "above",
-          "ma20": 20.753,
+          "status": "breakout_up",
+          "ma20": 20.798,
           "close": 21.45,
           "change_pct": 0.52,
-          "deviation": 3.36,
-          "above_streak": 3,
+          "deviation": 3.13,
+          "above_streak": 1,
           "below_streak": 0,
           "deviation_alert": null
         },
@@ -620,13 +620,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-04",
-          "open": 3313.351,
-          "high": 3372.625,
-          "low": 3308.289,
-          "close": 3364.38
-        },
         {
           "date": "2026-08-05",
           "open": 3381.519,
@@ -1249,6 +1242,13 @@
           "high": 2764.45,
           "low": 2704.96,
           "close": 2751.298
+        },
+        {
+          "date": "2026-12-16",
+          "open": 2733.555,
+          "high": 2775.601,
+          "low": 2729.695,
+          "close": 2749.639
         }
       ]
     },
@@ -1256,9 +1256,9 @@
       "name": "算力",
       "ths_code": "308828",
       "status": "tangle",
-      "ma20": 1818.15,
-      "close": 1852.12,
-      "deviation": 1.87,
+      "ma20": 1819.81,
+      "close": 1848.76,
+      "deviation": 1.59,
       "stock_count": 50,
       "status_counts": {
         "breakout_up": 17,
@@ -1869,13 +1869,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-04",
-          "open": 2040.408,
-          "high": 2107.387,
-          "low": 2035.985,
-          "close": 2102.952
-        },
         {
           "date": "2026-08-05",
           "open": 2095.399,
@@ -2498,6 +2491,13 @@
           "high": 1865.71,
           "low": 1823.814,
           "close": 1852.117
+        },
+        {
+          "date": "2026-12-16",
+          "open": 1832.562,
+          "high": 1871.093,
+          "low": 1819.241,
+          "close": 1848.762
         }
       ]
     },
@@ -2505,9 +2505,9 @@
       "name": "芯片",
       "ths_code": "301085",
       "status": "bullish",
-      "ma20": 3902.13,
-      "close": 4022.01,
-      "deviation": 3.07,
+      "ma20": 3910.55,
+      "close": 4029.28,
+      "deviation": 3.04,
       "stock_count": 49,
       "status_counts": {
         "breakout_up": 18,
@@ -3106,13 +3106,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-04",
-          "open": 4360.742,
-          "high": 4527.734,
-          "low": 4338.276,
-          "close": 4510.974
-        },
         {
           "date": "2026-08-05",
           "open": 4495.342,
@@ -3735,6 +3728,13 @@
           "high": 4050.477,
           "low": 3927.502,
           "close": 4022.005
+        },
+        {
+          "date": "2026-12-16",
+          "open": 3984.103,
+          "high": 4096.826,
+          "low": 3974.657,
+          "close": 4029.275
         }
       ]
     },
@@ -3742,9 +3742,9 @@
       "name": "AI应用",
       "ths_code": "309264",
       "status": "tangle",
-      "ma20": 756.66,
-      "close": 770.71,
-      "deviation": 1.86,
+      "ma20": 756.81,
+      "close": 767.75,
+      "deviation": 1.45,
       "stock_count": 50,
       "status_counts": {
         "breakout_up": 15,
@@ -4356,13 +4356,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-04",
-          "open": 823.523,
-          "high": 843.524,
-          "low": 823.523,
-          "close": 842.025
-        },
         {
           "date": "2026-08-05",
           "open": 840.299,
@@ -4985,6 +4978,13 @@
           "high": 780.688,
           "low": 764.635,
           "close": 770.714
+        },
+        {
+          "date": "2026-12-16",
+          "open": 764.186,
+          "high": 774.156,
+          "low": 758.723,
+          "close": 767.754
         }
       ]
     },
@@ -4992,20 +4992,619 @@
       "name": "人形机器人",
       "ths_code": "309119",
       "status": "bullish",
-      "ma20": 2038.52,
-      "close": 2143.51,
-      "deviation": 5.15,
-      "stock_count": 0,
-      "status_counts": {},
-      "stocks": [],
-      "klines": [
+      "ma20": 2045.85,
+      "close": 2162.47,
+      "deviation": 5.7,
+      "stock_count": 50,
+      "status_counts": {
+        "above": 38,
+        "breakout_up": 9,
+        "excluded": 1,
+        "tangle": 2
+      },
+      "stocks": [
         {
-          "date": "2026-08-04",
-          "open": 2222.819,
-          "high": 2278.332,
-          "low": 2208.422,
-          "close": 2271.501
+          "code": "300508",
+          "name": "维宏股份",
+          "status": "above",
+          "ma20": 43.174,
+          "close": 54.96,
+          "change_pct": 20.0,
+          "deviation": 27.3,
+          "above_streak": 3,
+          "below_streak": 0,
+          "deviation_alert": null
         },
+        {
+          "code": "301133",
+          "name": "金钟股份",
+          "status": "above",
+          "ma20": 21.039,
+          "close": 24.97,
+          "change_pct": 14.54,
+          "deviation": 18.68,
+          "above_streak": 2,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "920593",
+          "name": "鼎智科技",
+          "status": "breakout_up",
+          "ma20": 16.704,
+          "close": 18.6,
+          "change_pct": 12.93,
+          "deviation": 11.35,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688360",
+          "name": "德马科技",
+          "status": "above",
+          "ma20": 16.614,
+          "close": 19.49,
+          "change_pct": 12.14,
+          "deviation": 17.31,
+          "above_streak": 2,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "603728",
+          "name": "鸣志电器",
+          "status": "above",
+          "ma20": 51.761,
+          "close": 60.45,
+          "change_pct": 10.01,
+          "deviation": 16.79,
+          "above_streak": 3,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "003021",
+          "name": "兆威机电",
+          "status": "above",
+          "ma20": 88.667,
+          "close": 109.87,
+          "change_pct": 10.0,
+          "deviation": 23.91,
+          "above_streak": 5,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002979",
+          "name": "雷赛智能",
+          "status": "above",
+          "ma20": 48.635,
+          "close": 57.99,
+          "change_pct": 10.0,
+          "deviation": 19.24,
+          "above_streak": 6,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "603933",
+          "name": "睿能科技",
+          "status": "above",
+          "ma20": 15.793,
+          "close": 17.97,
+          "change_pct": 9.98,
+          "deviation": 13.78,
+          "above_streak": 2,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002009",
+          "name": "天奇股份",
+          "status": "above",
+          "ma20": 15.228,
+          "close": 17.42,
+          "change_pct": 9.97,
+          "deviation": 14.4,
+          "above_streak": 2,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "600592",
+          "name": "龙溪股份",
+          "status": "above",
+          "ma20": 14.268,
+          "close": 16.87,
+          "change_pct": 9.97,
+          "deviation": 18.23,
+          "above_streak": 6,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688160",
+          "name": "步科股份",
+          "status": "above",
+          "ma20": 95.018,
+          "close": 108.76,
+          "change_pct": 9.31,
+          "deviation": 14.46,
+          "above_streak": 2,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688489",
+          "name": "三未信安",
+          "status": "above",
+          "ma20": 34.37,
+          "close": 43.31,
+          "change_pct": 9.09,
+          "deviation": 26.01,
+          "above_streak": 13,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688678",
+          "name": "福立旺",
+          "status": "above",
+          "ma20": 17.221,
+          "close": 20.03,
+          "change_pct": 8.09,
+          "deviation": 16.31,
+          "above_streak": 4,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "603119",
+          "name": "浙江荣泰",
+          "status": "above",
+          "ma20": 54.471,
+          "close": 66.72,
+          "change_pct": 7.86,
+          "deviation": 22.49,
+          "above_streak": 3,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "601689",
+          "name": "拓普集团",
+          "status": "breakout_up",
+          "ma20": 49.866,
+          "close": 54.19,
+          "change_pct": 7.76,
+          "deviation": 8.67,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688320",
+          "name": "禾川科技",
+          "status": "above",
+          "ma20": 31.166,
+          "close": 35.4,
+          "change_pct": 7.57,
+          "deviation": 13.58,
+          "above_streak": 7,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "300946",
+          "name": "恒而达",
+          "status": "above",
+          "ma20": 34.107,
+          "close": 40.76,
+          "change_pct": 7.49,
+          "deviation": 19.51,
+          "above_streak": 13,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "301216",
+          "name": "万凯新材",
+          "status": "above",
+          "ma20": 13.446,
+          "close": 14.82,
+          "change_pct": 6.62,
+          "deviation": 10.22,
+          "above_streak": 2,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688772",
+          "name": "珠海冠宇",
+          "status": "breakout_up",
+          "ma20": 14.394,
+          "close": 15.15,
+          "change_pct": 6.32,
+          "deviation": 5.25,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "001283",
+          "name": "豪鹏科技",
+          "status": "breakout_up",
+          "ma20": 48.166,
+          "close": 50.9,
+          "change_pct": 6.31,
+          "deviation": 5.68,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002048",
+          "name": "宁波华翔",
+          "status": "above",
+          "ma20": 18.267,
+          "close": 20.64,
+          "change_pct": 6.12,
+          "deviation": 12.99,
+          "above_streak": 3,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688800",
+          "name": "瑞可达",
+          "status": "above",
+          "ma20": 31.89,
+          "close": 34.46,
+          "change_pct": 6.0,
+          "deviation": 8.06,
+          "above_streak": 3,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002579",
+          "name": "中京电子",
+          "status": "excluded",
+          "ma20": 17.157,
+          "close": 15.65,
+          "change_pct": 5.96,
+          "deviation": -8.79,
+          "above_streak": 0,
+          "below_streak": 4,
+          "deviation_alert": null
+        },
+        {
+          "code": "300956",
+          "name": "英力股份",
+          "status": "above",
+          "ma20": 8.694,
+          "close": 9.61,
+          "change_pct": 5.95,
+          "deviation": 10.54,
+          "above_streak": 5,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "603337",
+          "name": "杰克科技",
+          "status": "above",
+          "ma20": 38.641,
+          "close": 44.6,
+          "change_pct": 5.86,
+          "deviation": 15.42,
+          "above_streak": 4,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "000700",
+          "name": "模塑科技",
+          "status": "above",
+          "ma20": 15.863,
+          "close": 17.84,
+          "change_pct": 5.69,
+          "deviation": 12.46,
+          "above_streak": 8,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "301252",
+          "name": "同星科技",
+          "status": "above",
+          "ma20": 44.207,
+          "close": 56.42,
+          "change_pct": 5.66,
+          "deviation": 27.63,
+          "above_streak": 7,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "603920",
+          "name": "世运电路",
+          "status": "breakout_up",
+          "ma20": 36.71,
+          "close": 38.9,
+          "change_pct": 5.65,
+          "deviation": 5.97,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002611",
+          "name": "东方精工",
+          "status": "above",
+          "ma20": 12.886,
+          "close": 14.06,
+          "change_pct": 5.32,
+          "deviation": 9.11,
+          "above_streak": 2,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "300809",
+          "name": "华辰装备",
+          "status": "above",
+          "ma20": 19.738,
+          "close": 22.62,
+          "change_pct": 5.16,
+          "deviation": 14.6,
+          "above_streak": 7,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688381",
+          "name": "帝奥微",
+          "status": "above",
+          "ma20": 25.6,
+          "close": 28.96,
+          "change_pct": 5.12,
+          "deviation": 13.12,
+          "above_streak": 3,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "001232",
+          "name": "嘉立创",
+          "status": "above",
+          "ma20": 172.0,
+          "close": 193.47,
+          "change_pct": 5.1,
+          "deviation": 12.48,
+          "above_streak": 3,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "300007",
+          "name": "汉威科技",
+          "status": "above",
+          "ma20": 38.343,
+          "close": 42.05,
+          "change_pct": 4.97,
+          "deviation": 9.67,
+          "above_streak": 2,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "603667",
+          "name": "五洲新春",
+          "status": "above",
+          "ma20": 51.545,
+          "close": 64.6,
+          "change_pct": 4.9,
+          "deviation": 25.33,
+          "above_streak": 7,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "603662",
+          "name": "柯力传感",
+          "status": "above",
+          "ma20": 54.724,
+          "close": 64.99,
+          "change_pct": 4.86,
+          "deviation": 18.76,
+          "above_streak": 6,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688557",
+          "name": "兰剑智能",
+          "status": "above",
+          "ma20": 17.211,
+          "close": 19.18,
+          "change_pct": 4.75,
+          "deviation": 11.44,
+          "above_streak": 7,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002050",
+          "name": "三花智控",
+          "status": "breakout_up",
+          "ma20": 33.544,
+          "close": 35.79,
+          "change_pct": 4.53,
+          "deviation": 6.7,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002273",
+          "name": "水晶光电",
+          "status": "tangle",
+          "ma20": 21.907,
+          "close": 21.96,
+          "change_pct": 4.37,
+          "deviation": 0.24,
+          "above_streak": 0,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "301345",
+          "name": "涛涛车业",
+          "status": "above",
+          "ma20": 109.343,
+          "close": 119.37,
+          "change_pct": 4.31,
+          "deviation": 9.17,
+          "above_streak": 2,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "600699",
+          "name": "均胜电子",
+          "status": "breakout_up",
+          "ma20": 18.979,
+          "close": 20.31,
+          "change_pct": 4.21,
+          "deviation": 7.01,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "300224",
+          "name": "正海磁材",
+          "status": "above",
+          "ma20": 12.085,
+          "close": 13.49,
+          "change_pct": 4.17,
+          "deviation": 11.62,
+          "above_streak": 2,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002850",
+          "name": "科达利",
+          "status": "above",
+          "ma20": 151.92,
+          "close": 163.52,
+          "change_pct": 4.15,
+          "deviation": 7.64,
+          "above_streak": 2,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "300825",
+          "name": "阿尔特",
+          "status": "above",
+          "ma20": 12.146,
+          "close": 13.6,
+          "change_pct": 4.13,
+          "deviation": 11.97,
+          "above_streak": 5,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "300278",
+          "name": "华昌达",
+          "status": "above",
+          "ma20": 3.429,
+          "close": 4.3,
+          "change_pct": 4.12,
+          "deviation": 25.4,
+          "above_streak": 2,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "001339",
+          "name": "智微智能",
+          "status": "breakout_up",
+          "ma20": 56.534,
+          "close": 60.0,
+          "change_pct": 4.11,
+          "deviation": 6.13,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "300503",
+          "name": "昊志机电",
+          "status": "above",
+          "ma20": 55.249,
+          "close": 59.17,
+          "change_pct": 4.06,
+          "deviation": 7.1,
+          "above_streak": 2,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002384",
+          "name": "东山精密",
+          "status": "tangle",
+          "ma20": 76.659,
+          "close": 77.12,
+          "change_pct": 4.06,
+          "deviation": 0.6,
+          "above_streak": 0,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688836",
+          "name": "宇树科技",
+          "status": "above",
+          "ma20": 718.881,
+          "close": 762.3,
+          "change_pct": 4.01,
+          "deviation": 6.04,
+          "above_streak": 5,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "001298",
+          "name": "好上好",
+          "status": "breakout_up",
+          "ma20": 14.844,
+          "close": 15.65,
+          "change_pct": 3.99,
+          "deviation": 5.43,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "300353",
+          "name": "东土科技",
+          "status": "above",
+          "ma20": 14.742,
+          "close": 16.31,
+          "change_pct": 3.95,
+          "deviation": 10.64,
+          "above_streak": 12,
+          "below_streak": 0,
+          "deviation_alert": null
+        }
+      ],
+      "klines": [
         {
           "date": "2026-08-05",
           "open": 2268.667,
@@ -5628,6 +6227,13 @@
           "high": 2163.106,
           "low": 2091.399,
           "close": 2143.507
+        },
+        {
+          "date": "2026-12-16",
+          "open": 2129.109,
+          "high": 2184.461,
+          "low": 2121.939,
+          "close": 2162.469
         }
       ]
     },
@@ -5635,15 +6241,15 @@
       "name": "商业航天",
       "ths_code": "309130",
       "status": "tangle",
-      "ma20": 1733.37,
-      "close": 1771.58,
-      "deviation": 2.2,
-      "stock_count": 30,
+      "ma20": 1735.14,
+      "close": 1772.56,
+      "deviation": 2.16,
+      "stock_count": 50,
       "status_counts": {
-        "above": 17,
-        "breakout_up": 6,
-        "tangle": 5,
-        "excluded": 2
+        "above": 26,
+        "breakout_up": 10,
+        "tangle": 11,
+        "excluded": 3
       },
       "stocks": [
         {
@@ -6005,16 +6611,249 @@
           "above_streak": 3,
           "below_streak": 0,
           "deviation_alert": null
+        },
+        {
+          "code": "002938",
+          "name": "鹏鼎控股",
+          "status": "excluded",
+          "ma20": 47.285,
+          "close": 45.52,
+          "change_pct": 3.01,
+          "deviation": -3.73,
+          "above_streak": 0,
+          "below_streak": 6,
+          "deviation_alert": null
+        },
+        {
+          "code": "688048",
+          "name": "长光华芯",
+          "status": "above",
+          "ma20": 132.57,
+          "close": 140.32,
+          "change_pct": 2.96,
+          "deviation": 5.85,
+          "above_streak": 2,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "301682",
+          "name": "宏明电子",
+          "status": "breakout_up",
+          "ma20": 86.174,
+          "close": 89.92,
+          "change_pct": 2.91,
+          "deviation": 4.35,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688378",
+          "name": "奥来德",
+          "status": "tangle",
+          "ma20": 34.442,
+          "close": 35.22,
+          "change_pct": 2.86,
+          "deviation": 2.26,
+          "above_streak": 0,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688523",
+          "name": "航天环宇",
+          "status": "tangle",
+          "ma20": 28.872,
+          "close": 28.95,
+          "change_pct": 2.84,
+          "deviation": 0.27,
+          "above_streak": 0,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "600330",
+          "name": "天通股份",
+          "status": "breakout_up",
+          "ma20": 14.694,
+          "close": 15.12,
+          "change_pct": 2.79,
+          "deviation": 2.9,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688387",
+          "name": "信科移动",
+          "status": "above",
+          "ma20": 10.146,
+          "close": 10.86,
+          "change_pct": 2.74,
+          "deviation": 7.03,
+          "above_streak": 7,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "300354",
+          "name": "东华测试",
+          "status": "above",
+          "ma20": 28.755,
+          "close": 30.46,
+          "change_pct": 2.73,
+          "deviation": 5.93,
+          "above_streak": 14,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002600",
+          "name": "领益智造",
+          "status": "above",
+          "ma20": 10.674,
+          "close": 11.33,
+          "change_pct": 2.72,
+          "deviation": 6.15,
+          "above_streak": 3,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "603305",
+          "name": "旭升集团",
+          "status": "above",
+          "ma20": 11.756,
+          "close": 12.97,
+          "change_pct": 2.61,
+          "deviation": 10.33,
+          "above_streak": 6,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "600105",
+          "name": "永鼎股份",
+          "status": "above",
+          "ma20": 21.595,
+          "close": 22.74,
+          "change_pct": 2.48,
+          "deviation": 5.3,
+          "above_streak": 3,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688716",
+          "name": "中研股份",
+          "status": "above",
+          "ma20": 20.796,
+          "close": 22.03,
+          "change_pct": 2.47,
+          "deviation": 5.93,
+          "above_streak": 2,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "001389",
+          "name": "广合科技",
+          "status": "tangle",
+          "ma20": 87.647,
+          "close": 86.61,
+          "change_pct": 2.44,
+          "deviation": -1.18,
+          "above_streak": 0,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002129",
+          "name": "TCL中环",
+          "status": "tangle",
+          "ma20": 7.827,
+          "close": 8.01,
+          "change_pct": 2.43,
+          "deviation": 2.34,
+          "above_streak": 0,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688651",
+          "name": "盛邦安全",
+          "status": "above",
+          "ma20": 21.343,
+          "close": 26.58,
+          "change_pct": 2.27,
+          "deviation": 24.53,
+          "above_streak": 11,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688033",
+          "name": "*ST天宜",
+          "status": "breakout_up",
+          "ma20": 3.477,
+          "close": 3.66,
+          "change_pct": 2.23,
+          "deviation": 5.26,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688182",
+          "name": "灿勤科技",
+          "status": "tangle",
+          "ma20": 18.021,
+          "close": 18.35,
+          "change_pct": 2.23,
+          "deviation": 1.83,
+          "above_streak": 0,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "300124",
+          "name": "汇川技术",
+          "status": "above",
+          "ma20": 54.685,
+          "close": 57.88,
+          "change_pct": 2.23,
+          "deviation": 5.84,
+          "above_streak": 3,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "300433",
+          "name": "蓝思科技",
+          "status": "tangle",
+          "ma20": 23.739,
+          "close": 23.56,
+          "change_pct": 2.21,
+          "deviation": -0.76,
+          "above_streak": 0,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688582",
+          "name": "芯动联科",
+          "status": "breakout_up",
+          "ma20": 27.409,
+          "close": 28.4,
+          "change_pct": 2.16,
+          "deviation": 3.62,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-04",
-          "open": 1990.541,
-          "high": 2037.596,
-          "low": 1980.484,
-          "close": 2032.151
-        },
         {
           "date": "2026-08-05",
           "open": 2027.101,
@@ -6637,6 +7476,13 @@
           "high": 1785.062,
           "low": 1742.3,
           "close": 1771.582
+        },
+        {
+          "date": "2026-12-16",
+          "open": 1758.229,
+          "high": 1795.489,
+          "low": 1749.171,
+          "close": 1772.564
         }
       ]
     }
