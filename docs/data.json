@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 01:06",
+  "updated_at": "2026-12-20 16:10",
   "trade_date": "2026-12-20",
   "sectors": [
     {
@@ -4287,10 +4287,10 @@
           "code": "000513",
           "name": "丽珠集团",
           "status": "tangle",
-          "ma20": 29.834,
+          "ma20": 29.71,
           "close": 29.9,
           "change_pct": 1.29,
-          "deviation": 0.22,
+          "deviation": 0.64,
           "above_streak": 0,
           "below_streak": 0,
           "deviation_alert": null
