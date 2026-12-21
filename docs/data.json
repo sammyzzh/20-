@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21 16:11",
-  "trade_date": "2026-12-21",
+  "updated_at": "2026-12-22 01:50",
+  "trade_date": "2026-12-22",
   "sectors": [
     {
       "name": "小金属",
@@ -1255,9 +1255,9 @@
       "name": "算力",
       "ths_code": "308828",
       "status": "tangle",
-      "ma20": 1834.1,
-      "close": 1836.48,
-      "deviation": 0.13,
+      "ma20": 1843.39,
+      "close": 1893.23,
+      "deviation": 2.7,
       "stock_count": 50,
       "status_counts": {
         "breakout_up": 22,
@@ -1868,13 +1868,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-07",
-          "open": 2161.436,
-          "high": 2174.414,
-          "low": 2112.946,
-          "close": 2171.699
-        },
         {
           "date": "2026-08-10",
           "open": 2175.249,
@@ -2497,6 +2490,13 @@
           "high": 1881.598,
           "low": 1829.814,
           "close": 1836.483
+        },
+        {
+          "date": "2026-12-21",
+          "open": 1841.759,
+          "high": 1903.364,
+          "low": 1840.109,
+          "close": 1893.229
         }
       ]
     },
@@ -2504,13 +2504,14 @@
       "name": "芯片",
       "ths_code": "301085",
       "status": "tangle",
-      "ma20": 3945.81,
-      "close": 4002.3,
-      "deviation": 1.43,
-      "stock_count": 10,
+      "ma20": 3965.23,
+      "close": 4082.21,
+      "deviation": 2.95,
+      "stock_count": 50,
       "status_counts": {
-        "breakout_up": 5,
-        "above": 5
+        "breakout_up": 22,
+        "above": 26,
+        "tangle": 2
       },
       "stocks": [
         {
@@ -2632,16 +2633,489 @@
           "above_streak": 1,
           "below_streak": 0,
           "deviation_alert": null
+        },
+        {
+          "code": "002131",
+          "name": "利欧股份",
+          "status": "breakout_up",
+          "ma20": 4.146,
+          "close": 4.35,
+          "change_pct": 10.13,
+          "deviation": 4.93,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002212",
+          "name": "天融信",
+          "status": "above",
+          "ma20": 6.271,
+          "close": 7.55,
+          "change_pct": 10.06,
+          "deviation": 20.41,
+          "above_streak": 15,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "603956",
+          "name": "威派格",
+          "status": "breakout_up",
+          "ma20": 7.156,
+          "close": 7.66,
+          "change_pct": 10.06,
+          "deviation": 7.04,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002583",
+          "name": "海能达",
+          "status": "above",
+          "ma20": 8.6,
+          "close": 11.28,
+          "change_pct": 10.05,
+          "deviation": 31.16,
+          "above_streak": 14,
+          "below_streak": 0,
+          "deviation_alert": "warn"
+        },
+        {
+          "code": "002104",
+          "name": "恒宝股份",
+          "status": "above",
+          "ma20": 9.509,
+          "close": 10.97,
+          "change_pct": 10.03,
+          "deviation": 15.36,
+          "above_streak": 4,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "600797",
+          "name": "浙大网新",
+          "status": "above",
+          "ma20": 7.266,
+          "close": 9.45,
+          "change_pct": 10.01,
+          "deviation": 30.05,
+          "above_streak": 16,
+          "below_streak": 0,
+          "deviation_alert": "warn"
+        },
+        {
+          "code": "003029",
+          "name": "吉大正元",
+          "status": "above",
+          "ma20": 20.482,
+          "close": 23.67,
+          "change_pct": 9.99,
+          "deviation": 15.57,
+          "above_streak": 16,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "603232",
+          "name": "格尔软件",
+          "status": "above",
+          "ma20": 18.425,
+          "close": 23.01,
+          "change_pct": 9.99,
+          "deviation": 24.89,
+          "above_streak": 16,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002368",
+          "name": "太极股份",
+          "status": "above",
+          "ma20": 12.245,
+          "close": 15.75,
+          "change_pct": 9.99,
+          "deviation": 28.62,
+          "above_streak": 3,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002903",
+          "name": "宇环数控",
+          "status": "breakout_up",
+          "ma20": 20.111,
+          "close": 21.26,
+          "change_pct": 9.98,
+          "deviation": 5.71,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "000066",
+          "name": "中国长城",
+          "status": "breakout_up",
+          "ma20": 12.901,
+          "close": 13.77,
+          "change_pct": 9.98,
+          "deviation": 6.74,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "603360",
+          "name": "百傲化学",
+          "status": "above",
+          "ma20": 11.334,
+          "close": 13.13,
+          "change_pct": 9.97,
+          "deviation": 15.84,
+          "above_streak": 2,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "300386",
+          "name": "飞天诚信",
+          "status": "above",
+          "ma20": 11.854,
+          "close": 14.24,
+          "change_pct": 9.88,
+          "deviation": 20.13,
+          "above_streak": 14,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002076",
+          "name": "星光股份",
+          "status": "breakout_up",
+          "ma20": 2.142,
+          "close": 2.24,
+          "change_pct": 9.8,
+          "deviation": 4.58,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688262",
+          "name": "国芯科技",
+          "status": "above",
+          "ma20": 29.081,
+          "close": 35.18,
+          "change_pct": 9.8,
+          "deviation": 20.97,
+          "above_streak": 16,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688081",
+          "name": "兴图新科",
+          "status": "tangle",
+          "ma20": 21.351,
+          "close": 21.53,
+          "change_pct": 9.12,
+          "deviation": 0.84,
+          "above_streak": 0,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "300418",
+          "name": "昆仑万维",
+          "status": "breakout_up",
+          "ma20": 34.258,
+          "close": 35.84,
+          "change_pct": 9.04,
+          "deviation": 4.62,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002362",
+          "name": "汉王科技",
+          "status": "breakout_up",
+          "ma20": 14.548,
+          "close": 15.8,
+          "change_pct": 8.89,
+          "deviation": 8.61,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "300007",
+          "name": "汉威科技",
+          "status": "breakout_up",
+          "ma20": 39.544,
+          "close": 42.06,
+          "change_pct": 8.63,
+          "deviation": 6.36,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "300652",
+          "name": "雷迪克",
+          "status": "above",
+          "ma20": 34.125,
+          "close": 39.22,
+          "change_pct": 8.31,
+          "deviation": 14.93,
+          "above_streak": 17,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688258",
+          "name": "卓易信息",
+          "status": "breakout_up",
+          "ma20": 69.702,
+          "close": 75.58,
+          "change_pct": 8.13,
+          "deviation": 8.43,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688327",
+          "name": "云从科技",
+          "status": "breakout_up",
+          "ma20": 9.003,
+          "close": 9.34,
+          "change_pct": 8.1,
+          "deviation": 3.74,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "300825",
+          "name": "阿尔特",
+          "status": "above",
+          "ma20": 12.676,
+          "close": 14.6,
+          "change_pct": 8.07,
+          "deviation": 15.17,
+          "above_streak": 8,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002985",
+          "name": "北摩高科",
+          "status": "breakout_up",
+          "ma20": 24.382,
+          "close": 25.51,
+          "change_pct": 7.96,
+          "deviation": 4.63,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "300659",
+          "name": "中孚信息",
+          "status": "above",
+          "ma20": 10.29,
+          "close": 11.9,
+          "change_pct": 7.89,
+          "deviation": 15.64,
+          "above_streak": 16,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "600198",
+          "name": "大唐电信",
+          "status": "breakout_up",
+          "ma20": 7.156,
+          "close": 7.68,
+          "change_pct": 7.71,
+          "deviation": 7.32,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "300562",
+          "name": "乐心股份",
+          "status": "breakout_up",
+          "ma20": 11.226,
+          "close": 12.29,
+          "change_pct": 7.71,
+          "deviation": 9.48,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002268",
+          "name": "电科网安",
+          "status": "above",
+          "ma20": 19.261,
+          "close": 29.65,
+          "change_pct": 7.54,
+          "deviation": 53.93,
+          "above_streak": 16,
+          "below_streak": 0,
+          "deviation_alert": "strong"
+        },
+        {
+          "code": "600271",
+          "name": "航天信息",
+          "status": "above",
+          "ma20": 6.58,
+          "close": 7.28,
+          "change_pct": 7.37,
+          "deviation": 10.64,
+          "above_streak": 9,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "300077",
+          "name": "国民技术",
+          "status": "above",
+          "ma20": 17.343,
+          "close": 19.45,
+          "change_pct": 7.22,
+          "deviation": 12.15,
+          "above_streak": 14,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688322",
+          "name": "奥比中光",
+          "status": "breakout_up",
+          "ma20": 106.356,
+          "close": 111.55,
+          "change_pct": 7.18,
+          "deviation": 4.88,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "000032",
+          "name": "深桑达A",
+          "status": "above",
+          "ma20": 10.887,
+          "close": 12.01,
+          "change_pct": 7.04,
+          "deviation": 10.31,
+          "above_streak": 3,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002516",
+          "name": "旷达科技",
+          "status": "above",
+          "ma20": 5.058,
+          "close": 5.7,
+          "change_pct": 6.94,
+          "deviation": 12.7,
+          "above_streak": 6,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "920640",
+          "name": "富士达",
+          "status": "breakout_up",
+          "ma20": 21.812,
+          "close": 22.52,
+          "change_pct": 6.83,
+          "deviation": 3.24,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "600444",
+          "name": "国机通用",
+          "status": "above",
+          "ma20": 12.015,
+          "close": 15.05,
+          "change_pct": 6.81,
+          "deviation": 25.26,
+          "above_streak": 7,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688828",
+          "name": "国仪公司",
+          "status": "tangle",
+          "ma20": 63.65,
+          "close": 64.37,
+          "change_pct": 6.73,
+          "deviation": 1.13,
+          "above_streak": 0,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688709",
+          "name": "成都华微",
+          "status": "breakout_up",
+          "ma20": 20.856,
+          "close": 21.59,
+          "change_pct": 6.62,
+          "deviation": 3.52,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "300353",
+          "name": "东土科技",
+          "status": "breakout_up",
+          "ma20": 15.209,
+          "close": 16.24,
+          "change_pct": 6.56,
+          "deviation": 6.78,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "920015",
+          "name": "锦华新材",
+          "status": "above",
+          "ma20": 44.947,
+          "close": 49.3,
+          "change_pct": 6.48,
+          "deviation": 9.69,
+          "above_streak": 17,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688286",
+          "name": "敏芯股份",
+          "status": "above",
+          "ma20": 57.672,
+          "close": 62.58,
+          "change_pct": 6.41,
+          "deviation": 8.51,
+          "above_streak": 7,
+          "below_streak": 0,
+          "deviation_alert": null
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-07",
-          "open": 4775.67,
-          "high": 4883.513,
-          "low": 4700.45,
-          "close": 4874.778
-        },
         {
           "date": "2026-08-10",
           "open": 4894.538,
@@ -3264,16 +3738,23 @@
           "high": 4116.726,
           "low": 3987.43,
           "close": 4002.296
+        },
+        {
+          "date": "2026-12-21",
+          "open": 4012.271,
+          "high": 4110.215,
+          "low": 4012.271,
+          "close": 4082.212
         }
       ]
     },
     {
       "name": "AI应用",
       "ths_code": "309264",
-      "status": "tangle",
-      "ma20": 761.78,
-      "close": 764.58,
-      "deviation": 0.37,
+      "status": "bullish",
+      "ma20": 765.39,
+      "close": 797.54,
+      "deviation": 4.2,
       "stock_count": 50,
       "status_counts": {
         "breakout_up": 21,
@@ -3884,13 +4365,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-07",
-          "open": 853.701,
-          "high": 854.141,
-          "low": 833.348,
-          "close": 854.061
-        },
         {
           "date": "2026-08-10",
           "open": 855.359,
@@ -4513,16 +4987,23 @@
           "high": 781.474,
           "low": 761.663,
           "close": 764.577
+        },
+        {
+          "date": "2026-12-21",
+          "open": 766.961,
+          "high": 801.15,
+          "low": 765.869,
+          "close": 797.539
         }
       ]
     },
     {
       "name": "人形机器人",
       "ths_code": "309119",
-      "status": "unknown",
-      "ma20": null,
-      "close": null,
-      "deviation": null,
+      "status": "bullish",
+      "ma20": 2084.83,
+      "close": 2210.87,
+      "deviation": 6.05,
       "stock_count": 50,
       "status_counts": {
         "above": 28,
@@ -5050,10 +5531,10 @@
           "code": "002516",
           "name": "旷达科技",
           "status": "above",
-          "ma20": 5.058,
+          "ma20": 5.059,
           "close": 5.7,
           "change_pct": 6.94,
-          "deviation": 12.7,
+          "deviation": 12.68,
           "above_streak": 6,
           "below_streak": 0,
           "deviation_alert": null
@@ -5131,19 +5612,652 @@
           "deviation_alert": null
         }
       ],
-      "klines": []
+      "klines": [
+        {
+          "date": "2026-08-10",
+          "open": 2381.376,
+          "high": 2381.592,
+          "low": 2345.245,
+          "close": 2378.607
+        },
+        {
+          "date": "2026-08-11",
+          "open": 2366.683,
+          "high": 2404.216,
+          "low": 2342.183,
+          "close": 2383.475
+        },
+        {
+          "date": "2026-08-12",
+          "open": 2382.497,
+          "high": 2416.464,
+          "low": 2380.089,
+          "close": 2414.94
+        },
+        {
+          "date": "2026-08-13",
+          "open": 2427.901,
+          "high": 2436.665,
+          "low": 2378.754,
+          "close": 2378.754
+        },
+        {
+          "date": "2026-08-14",
+          "open": 2387.574,
+          "high": 2394.668,
+          "low": 2359.216,
+          "close": 2393.06
+        },
+        {
+          "date": "2026-08-17",
+          "open": 2399.588,
+          "high": 2456.487,
+          "low": 2387.877,
+          "close": 2456.487
+        },
+        {
+          "date": "2026-08-18",
+          "open": 2453.182,
+          "high": 2470.866,
+          "low": 2431.738,
+          "close": 2468.585
+        },
+        {
+          "date": "2026-08-19",
+          "open": 2431.388,
+          "high": 2431.388,
+          "low": 2293.462,
+          "close": 2299.326
+        },
+        {
+          "date": "2026-08-20",
+          "open": 2320.13,
+          "high": 2336.696,
+          "low": 2300.194,
+          "close": 2314.647
+        },
+        {
+          "date": "2026-08-21",
+          "open": 2302.927,
+          "high": 2337.663,
+          "low": 2277.349,
+          "close": 2331.225
+        },
+        {
+          "date": "2026-08-24",
+          "open": 2333.839,
+          "high": 2342.768,
+          "low": 2261.535,
+          "close": 2294.39
+        },
+        {
+          "date": "2026-08-25",
+          "open": 2276.091,
+          "high": 2334.451,
+          "low": 2257.698,
+          "close": 2327.049
+        },
+        {
+          "date": "2026-08-26",
+          "open": 2327.269,
+          "high": 2341.668,
+          "low": 2297.36,
+          "close": 2319.48
+        },
+        {
+          "date": "2026-08-27",
+          "open": 2318.409,
+          "high": 2364.489,
+          "low": 2312.178,
+          "close": 2364.028
+        },
+        {
+          "date": "2026-08-28",
+          "open": 2364.163,
+          "high": 2389.975,
+          "low": 2349.123,
+          "close": 2349.396
+        },
+        {
+          "date": "2026-08-31",
+          "open": 2323.557,
+          "high": 2395.561,
+          "low": 2323.17,
+          "close": 2395.561
+        },
+        {
+          "date": "2026-09-01",
+          "open": 2397.444,
+          "high": 2397.444,
+          "low": 2366.784,
+          "close": 2381.187
+        },
+        {
+          "date": "2026-09-02",
+          "open": 2359.664,
+          "high": 2379.889,
+          "low": 2342.889,
+          "close": 2367.765
+        },
+        {
+          "date": "2026-09-03",
+          "open": 2382.592,
+          "high": 2399.664,
+          "low": 2360.111,
+          "close": 2378.427
+        },
+        {
+          "date": "2026-09-04",
+          "open": 2397.208,
+          "high": 2413.05,
+          "low": 2326.952,
+          "close": 2340.638
+        },
+        {
+          "date": "2026-09-07",
+          "open": 2350.106,
+          "high": 2390.721,
+          "low": 2348.218,
+          "close": 2382.029
+        },
+        {
+          "date": "2026-09-08",
+          "open": 2383.799,
+          "high": 2392.623,
+          "low": 2362.046,
+          "close": 2372.262
+        },
+        {
+          "date": "2026-09-09",
+          "open": 2375.928,
+          "high": 2385.955,
+          "low": 2347.678,
+          "close": 2361.266
+        },
+        {
+          "date": "2026-09-10",
+          "open": 2348.215,
+          "high": 2348.215,
+          "low": 2319.389,
+          "close": 2320.538
+        },
+        {
+          "date": "2026-09-11",
+          "open": 2299.073,
+          "high": 2299.073,
+          "low": 2235.627,
+          "close": 2279.184
+        },
+        {
+          "date": "2026-09-14",
+          "open": 2267.808,
+          "high": 2312.103,
+          "low": 2254.303,
+          "close": 2296.561
+        },
+        {
+          "date": "2026-09-15",
+          "open": 2293.039,
+          "high": 2306.644,
+          "low": 2272.902,
+          "close": 2274.601
+        },
+        {
+          "date": "2026-09-16",
+          "open": 2270.886,
+          "high": 2322.827,
+          "low": 2259.035,
+          "close": 2315.675
+        },
+        {
+          "date": "2026-09-17",
+          "open": 2307.5,
+          "high": 2333.07,
+          "low": 2301.349,
+          "close": 2325.479
+        },
+        {
+          "date": "2026-09-18",
+          "open": 2345.152,
+          "high": 2372.118,
+          "low": 2345.152,
+          "close": 2369.259
+        },
+        {
+          "date": "2026-09-21",
+          "open": 2376.3,
+          "high": 2408.649,
+          "low": 2376.3,
+          "close": 2400.536
+        },
+        {
+          "date": "2026-09-22",
+          "open": 2416.41,
+          "high": 2426.874,
+          "low": 2394.727,
+          "close": 2403.634
+        },
+        {
+          "date": "2026-09-23",
+          "open": 2404.14,
+          "high": 2413.255,
+          "low": 2395.686,
+          "close": 2407.218
+        },
+        {
+          "date": "2026-09-24",
+          "open": 2399.97,
+          "high": 2417.262,
+          "low": 2374.964,
+          "close": 2375.512
+        },
+        {
+          "date": "2026-09-28",
+          "open": 2373.447,
+          "high": 2373.447,
+          "low": 2290.993,
+          "close": 2305.959
+        },
+        {
+          "date": "2026-09-29",
+          "open": 2301.27,
+          "high": 2333.956,
+          "low": 2295.496,
+          "close": 2320.884
+        },
+        {
+          "date": "2026-09-30",
+          "open": 2333.233,
+          "high": 2340.9,
+          "low": 2305.982,
+          "close": 2306.877
+        },
+        {
+          "date": "2026-10-08",
+          "open": 2308.374,
+          "high": 2331.522,
+          "low": 2240.098,
+          "close": 2254.73
+        },
+        {
+          "date": "2026-10-09",
+          "open": 2247.251,
+          "high": 2263.202,
+          "low": 2166.749,
+          "close": 2256.45
+        },
+        {
+          "date": "2026-10-12",
+          "open": 2251.753,
+          "high": 2255.781,
+          "low": 2217.681,
+          "close": 2219.371
+        },
+        {
+          "date": "2026-10-13",
+          "open": 2184.622,
+          "high": 2235.637,
+          "low": 2138.73,
+          "close": 2217.414
+        },
+        {
+          "date": "2026-10-14",
+          "open": 2211.054,
+          "high": 2214.625,
+          "low": 2163.897,
+          "close": 2164.546
+        },
+        {
+          "date": "2026-10-15",
+          "open": 2106.191,
+          "high": 2127.492,
+          "low": 2080.431,
+          "close": 2086.485
+        },
+        {
+          "date": "2026-10-16",
+          "open": 2119.73,
+          "high": 2151.263,
+          "low": 2093.431,
+          "close": 2109.825
+        },
+        {
+          "date": "2026-10-19",
+          "open": 2097.188,
+          "high": 2152.608,
+          "low": 2061.044,
+          "close": 2140.662
+        },
+        {
+          "date": "2026-10-20",
+          "open": 2135.174,
+          "high": 2224.134,
+          "low": 2134.468,
+          "close": 2207.451
+        },
+        {
+          "date": "2026-10-21",
+          "open": 2214.609,
+          "high": 2228.807,
+          "low": 2194.532,
+          "close": 2201.16
+        },
+        {
+          "date": "2026-10-22",
+          "open": 2199.996,
+          "high": 2228.644,
+          "low": 2161.825,
+          "close": 2161.825
+        },
+        {
+          "date": "2026-10-23",
+          "open": 2122.96,
+          "high": 2265.928,
+          "low": 2065.228,
+          "close": 2258.246
+        },
+        {
+          "date": "2026-10-26",
+          "open": 2248.031,
+          "high": 2269.393,
+          "low": 2224.644,
+          "close": 2240.465
+        },
+        {
+          "date": "2026-10-27",
+          "open": 2239.484,
+          "high": 2269.058,
+          "low": 2178.702,
+          "close": 2178.702
+        },
+        {
+          "date": "2026-10-28",
+          "open": 2191.128,
+          "high": 2301.845,
+          "low": 2191.128,
+          "close": 2268.784
+        },
+        {
+          "date": "2026-10-29",
+          "open": 2245.622,
+          "high": 2249.731,
+          "low": 2176.019,
+          "close": 2176.019
+        },
+        {
+          "date": "2026-10-30",
+          "open": 2121.572,
+          "high": 2192.68,
+          "low": 2084.692,
+          "close": 2084.692
+        },
+        {
+          "date": "2026-11-02",
+          "open": 2090.749,
+          "high": 2145.268,
+          "low": 2030.433,
+          "close": 2127.545
+        },
+        {
+          "date": "2026-11-03",
+          "open": 2108.739,
+          "high": 2135.365,
+          "low": 2056.506,
+          "close": 2068.972
+        },
+        {
+          "date": "2026-11-04",
+          "open": 2073.832,
+          "high": 2172.403,
+          "low": 2042.126,
+          "close": 2167.907
+        },
+        {
+          "date": "2026-11-05",
+          "open": 2143.27,
+          "high": 2237.895,
+          "low": 2143.27,
+          "close": 2223.436
+        },
+        {
+          "date": "2026-11-06",
+          "open": 2132.133,
+          "high": 2194.367,
+          "low": 2132.133,
+          "close": 2158.203
+        },
+        {
+          "date": "2026-11-09",
+          "open": 2193.316,
+          "high": 2239.201,
+          "low": 2180.294,
+          "close": 2192.708
+        },
+        {
+          "date": "2026-11-10",
+          "open": 2230.117,
+          "high": 2275.13,
+          "low": 2230.117,
+          "close": 2265.535
+        },
+        {
+          "date": "2026-11-11",
+          "open": 2259.671,
+          "high": 2320.882,
+          "low": 2258.532,
+          "close": 2315.044
+        },
+        {
+          "date": "2026-11-12",
+          "open": 2313.5,
+          "high": 2325.522,
+          "low": 2240.676,
+          "close": 2242.095
+        },
+        {
+          "date": "2026-11-13",
+          "open": 2251.032,
+          "high": 2268.718,
+          "low": 2181.562,
+          "close": 2188.502
+        },
+        {
+          "date": "2026-11-16",
+          "open": 2172.474,
+          "high": 2172.474,
+          "low": 2092.28,
+          "close": 2104.48
+        },
+        {
+          "date": "2026-11-17",
+          "open": 2086.246,
+          "high": 2112.83,
+          "low": 2027.033,
+          "close": 2041.797
+        },
+        {
+          "date": "2026-11-18",
+          "open": 2054.488,
+          "high": 2061.138,
+          "low": 1987.317,
+          "close": 2015.89
+        },
+        {
+          "date": "2026-11-19",
+          "open": 2009.021,
+          "high": 2010.808,
+          "low": 1944.873,
+          "close": 1953.899
+        },
+        {
+          "date": "2026-11-20",
+          "open": 1907.65,
+          "high": 1936.176,
+          "low": 1847.699,
+          "close": 1847.699
+        },
+        {
+          "date": "2026-11-23",
+          "open": 1817.835,
+          "high": 1966.976,
+          "low": 1817.835,
+          "close": 1956.918
+        },
+        {
+          "date": "2026-11-24",
+          "open": 2014.27,
+          "high": 2053.182,
+          "low": 1973.735,
+          "close": 1980.984
+        },
+        {
+          "date": "2026-11-25",
+          "open": 1953.397,
+          "high": 1985.135,
+          "low": 1866.744,
+          "close": 1866.744
+        },
+        {
+          "date": "2026-11-26",
+          "open": 1893.203,
+          "high": 1897.474,
+          "low": 1818.466,
+          "close": 1846.312
+        },
+        {
+          "date": "2026-11-27",
+          "open": 1855.803,
+          "high": 2029.608,
+          "low": 1848.299,
+          "close": 2029.608
+        },
+        {
+          "date": "2026-11-30",
+          "open": 2044.256,
+          "high": 2168.494,
+          "low": 2029.89,
+          "close": 2162.524
+        },
+        {
+          "date": "2026-12-01",
+          "open": 2133.945,
+          "high": 2161.481,
+          "low": 2101.135,
+          "close": 2120.996
+        },
+        {
+          "date": "2026-12-02",
+          "open": 2135.132,
+          "high": 2173.473,
+          "low": 2127.793,
+          "close": 2159.946
+        },
+        {
+          "date": "2026-12-03",
+          "open": 2149.749,
+          "high": 2179.546,
+          "low": 2137.362,
+          "close": 2151.156
+        },
+        {
+          "date": "2026-12-04",
+          "open": 2159.092,
+          "high": 2192.982,
+          "low": 2053.461,
+          "close": 2053.461
+        },
+        {
+          "date": "2026-12-07",
+          "open": 2026.938,
+          "high": 2069.788,
+          "low": 1979.097,
+          "close": 1995.993
+        },
+        {
+          "date": "2026-12-08",
+          "open": 1997.11,
+          "high": 2093.39,
+          "low": 1976.522,
+          "close": 2088.621
+        },
+        {
+          "date": "2026-12-09",
+          "open": 2073.835,
+          "high": 2107.21,
+          "low": 2058.402,
+          "close": 2080.523
+        },
+        {
+          "date": "2026-12-10",
+          "open": 2098.689,
+          "high": 2128.993,
+          "low": 2064.325,
+          "close": 2101.195
+        },
+        {
+          "date": "2026-12-11",
+          "open": 2052.684,
+          "high": 2102.011,
+          "low": 2040.933,
+          "close": 2094.527
+        },
+        {
+          "date": "2026-12-14",
+          "open": 2124.672,
+          "high": 2150.4,
+          "low": 2098.171,
+          "close": 2119.944
+        },
+        {
+          "date": "2026-12-15",
+          "open": 2109.446,
+          "high": 2163.106,
+          "low": 2091.399,
+          "close": 2143.507
+        },
+        {
+          "date": "2026-12-16",
+          "open": 2129.109,
+          "high": 2184.461,
+          "low": 2121.939,
+          "close": 2162.469
+        },
+        {
+          "date": "2026-12-17",
+          "open": 2172.969,
+          "high": 2216.61,
+          "low": 2171.178,
+          "close": 2186.039
+        },
+        {
+          "date": "2026-12-18",
+          "open": 2206.863,
+          "high": 2225.313,
+          "low": 2132.85,
+          "close": 2141.223
+        },
+        {
+          "date": "2026-12-21",
+          "open": 2147.588,
+          "high": 2223.452,
+          "low": 2147.588,
+          "close": 2210.866
+        }
+      ]
     },
     {
       "name": "商业航天",
       "ths_code": "309130",
-      "status": "tangle",
-      "ma20": 1748.54,
-      "close": 1765.74,
-      "deviation": 0.98,
-      "stock_count": 30,
+      "status": "bullish",
+      "ma20": 1756.87,
+      "close": 1820.45,
+      "deviation": 3.62,
+      "stock_count": 50,
       "status_counts": {
-        "above": 15,
-        "breakout_up": 15
+        "above": 22,
+        "breakout_up": 25,
+        "tangle": 2,
+        "excluded": 1
       },
       "stocks": [
         {
@@ -5505,16 +6619,249 @@
           "above_streak": 1,
           "below_streak": 0,
           "deviation_alert": null
+        },
+        {
+          "code": "688543",
+          "name": "国科军工",
+          "status": "breakout_up",
+          "ma20": 39.683,
+          "close": 43.13,
+          "change_pct": 8.39,
+          "deviation": 8.69,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688292",
+          "name": "浩瀚深度",
+          "status": "above",
+          "ma20": 16.378,
+          "close": 18.48,
+          "change_pct": 8.2,
+          "deviation": 12.83,
+          "above_streak": 10,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002985",
+          "name": "北摩高科",
+          "status": "breakout_up",
+          "ma20": 24.382,
+          "close": 25.51,
+          "change_pct": 7.96,
+          "deviation": 4.63,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688051",
+          "name": "佳华科技",
+          "status": "breakout_up",
+          "ma20": 19.052,
+          "close": 20.83,
+          "change_pct": 7.87,
+          "deviation": 9.33,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688010",
+          "name": "福光股份",
+          "status": "breakout_up",
+          "ma20": 22.518,
+          "close": 24.15,
+          "change_pct": 7.86,
+          "deviation": 7.25,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002268",
+          "name": "电科网安",
+          "status": "above",
+          "ma20": 19.261,
+          "close": 29.65,
+          "change_pct": 7.54,
+          "deviation": 53.93,
+          "above_streak": 16,
+          "below_streak": 0,
+          "deviation_alert": "strong"
+        },
+        {
+          "code": "688636",
+          "name": "智明达",
+          "status": "above",
+          "ma20": 23.045,
+          "close": 24.66,
+          "change_pct": 7.26,
+          "deviation": 7.01,
+          "above_streak": 16,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "301213",
+          "name": "观想科技",
+          "status": "breakout_up",
+          "ma20": 32.938,
+          "close": 34.83,
+          "change_pct": 7.17,
+          "deviation": 5.74,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "603859",
+          "name": "能科科技",
+          "status": "breakout_up",
+          "ma20": 34.025,
+          "close": 35.82,
+          "change_pct": 7.09,
+          "deviation": 5.28,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "000032",
+          "name": "深桑达A",
+          "status": "above",
+          "ma20": 10.887,
+          "close": 12.01,
+          "change_pct": 7.04,
+          "deviation": 10.31,
+          "above_streak": 3,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002516",
+          "name": "旷达科技",
+          "status": "above",
+          "ma20": 5.059,
+          "close": 5.7,
+          "change_pct": 6.94,
+          "deviation": 12.68,
+          "above_streak": 6,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "920640",
+          "name": "富士达",
+          "status": "breakout_up",
+          "ma20": 21.812,
+          "close": 22.52,
+          "change_pct": 6.83,
+          "deviation": 3.24,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "000026",
+          "name": "飞亚达",
+          "status": "above",
+          "ma20": 25.383,
+          "close": 29.0,
+          "change_pct": 6.62,
+          "deviation": 14.25,
+          "above_streak": 17,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688709",
+          "name": "成都华微",
+          "status": "breakout_up",
+          "ma20": 20.856,
+          "close": 21.59,
+          "change_pct": 6.62,
+          "deviation": 3.52,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "300353",
+          "name": "东土科技",
+          "status": "breakout_up",
+          "ma20": 15.209,
+          "close": 16.24,
+          "change_pct": 6.56,
+          "deviation": 6.78,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "301232",
+          "name": "飞沃科技",
+          "status": "tangle",
+          "ma20": 50.478,
+          "close": 51.28,
+          "change_pct": 6.35,
+          "deviation": 1.59,
+          "above_streak": 0,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688511",
+          "name": "天微电子",
+          "status": "excluded",
+          "ma20": 12.876,
+          "close": 11.91,
+          "change_pct": 6.34,
+          "deviation": -7.5,
+          "above_streak": 0,
+          "below_streak": 5,
+          "deviation_alert": null
+        },
+        {
+          "code": "301050",
+          "name": "雷电微力",
+          "status": "breakout_up",
+          "ma20": 21.199,
+          "close": 22.15,
+          "change_pct": 6.18,
+          "deviation": 4.49,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688568",
+          "name": "中科星图",
+          "status": "tangle",
+          "ma20": 28.829,
+          "close": 28.9,
+          "change_pct": 6.17,
+          "deviation": 0.25,
+          "above_streak": 0,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688716",
+          "name": "中研股份",
+          "status": "above",
+          "ma20": 21.351,
+          "close": 24.13,
+          "change_pct": 6.16,
+          "deviation": 13.02,
+          "above_streak": 5,
+          "below_streak": 0,
+          "deviation_alert": null
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-07",
-          "open": 2105.687,
-          "high": 2133.098,
-          "low": 2069.049,
-          "close": 2132.902
-        },
         {
           "date": "2026-08-10",
           "open": 2140.853,
@@ -6137,11 +7484,27 @@
           "high": 1814.273,
           "low": 1759.861,
           "close": 1765.739
+        },
+        {
+          "date": "2026-12-21",
+          "open": 1771.304,
+          "high": 1826.336,
+          "low": 1771.304,
+          "close": 1820.453
         }
       ]
     }
   ],
   "deviation_alerts": [
+    {
+      "sector": "芯片·商业航天",
+      "code": "002268",
+      "name": "电科网安",
+      "deviation": 53.93,
+      "alert": "strong",
+      "close": 29.65,
+      "ma20": 19.261
+    },
     {
       "sector": "商业航天",
       "code": "688651",
@@ -6206,7 +7569,7 @@
       "ma20": 52.912
     },
     {
-      "sector": "商业航天",
+      "sector": "芯片·商业航天",
       "code": "002583",
       "name": "海能达",
       "deviation": 31.16,
@@ -6233,7 +7596,7 @@
       "ma20": 14.998
     },
     {
-      "sector": "算力·AI应用",
+      "sector": "算力·芯片·AI应用",
       "code": "600797",
       "name": "浙大网新",
       "deviation": 30.05,
