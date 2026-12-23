@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-23 16:10",
+  "updated_at": "2026-12-23 23:42",
   "trade_date": "2026-12-23",
   "sectors": [
     {
       "name": "小金属",
       "ths_code": "300809",
       "status": "tangle",
-      "ma20": 2728.07,
-      "close": 2741.37,
-      "deviation": 0.49,
+      "ma20": 2725.72,
+      "close": 2694.36,
+      "deviation": -1.15,
       "stock_count": 50,
       "status_counts": {
         "above": 15,
@@ -1248,18 +1248,18 @@
           "date": "2026-12-23",
           "open": 2744.635,
           "high": 2761.241,
-          "low": 2720.37,
-          "close": 2741.372
+          "low": 2685.827,
+          "close": 2694.357
         }
       ]
     },
     {
       "name": "算力",
       "ths_code": "308828",
-      "status": "tangle",
-      "ma20": 1849.55,
-      "close": 1833.21,
-      "deviation": -0.88,
+      "status": "bearish",
+      "ma20": 1856.73,
+      "close": 1776.74,
+      "deviation": -4.31,
       "stock_count": 50,
       "status_counts": {
         "above": 19,
@@ -1861,23 +1861,16 @@
           "code": "000791",
           "name": "甘肃能源",
           "status": "tangle",
-          "ma20": 6.402,
+          "ma20": 6.434,
           "close": 6.31,
           "change_pct": -0.94,
-          "deviation": -1.43,
+          "deviation": -1.93,
           "above_streak": 0,
           "below_streak": 0,
           "deviation_alert": null
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-11",
-          "open": 2168.865,
-          "high": 2192.478,
-          "low": 2143.36,
-          "close": 2173.355
-        },
         {
           "date": "2026-08-12",
           "open": 2181.439,
@@ -2500,6 +2493,13 @@
           "high": 1889.679,
           "low": 1827.041,
           "close": 1833.208
+        },
+        {
+          "date": "2026-12-23",
+          "open": 1825.378,
+          "high": 1834.595,
+          "low": 1769.946,
+          "close": 1776.742
         }
       ]
     },
@@ -2510,10 +2510,10 @@
       "ma20": 3993.86,
       "close": 3834.22,
       "deviation": -4.0,
-      "stock_count": 49,
+      "stock_count": 48,
       "status_counts": {
         "above": 26,
-        "breakout_up": 6,
+        "breakout_up": 5,
         "tangle": 8,
         "excluded": 8,
         "below_d2": 1
@@ -2576,18 +2576,6 @@
           "change_pct": 10.0,
           "deviation": 2.1,
           "above_streak": 0,
-          "below_streak": 0,
-          "deviation_alert": null
-        },
-        {
-          "code": "003043",
-          "name": "华亚智能",
-          "status": "breakout_up",
-          "ma20": 42.537,
-          "close": 45.9,
-          "change_pct": 9.99,
-          "deviation": 7.91,
-          "above_streak": 1,
           "below_streak": 0,
           "deviation_alert": null
         },
@@ -3745,13 +3733,13 @@
       "name": "AI应用",
       "ths_code": "309264",
       "status": "tangle",
-      "ma20": 768.07,
-      "close": 778.19,
-      "deviation": 1.32,
-      "stock_count": 49,
+      "ma20": 771.03,
+      "close": 758.79,
+      "deviation": -1.59,
+      "stock_count": 50,
       "status_counts": {
         "breakout_up": 5,
-        "above": 31,
+        "above": 32,
         "below_d2": 1,
         "tangle": 10,
         "excluded": 2
@@ -3934,6 +3922,18 @@
           "change_pct": 2.05,
           "deviation": 2.58,
           "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002517",
+          "name": "恺英网络",
+          "status": "above",
+          "ma20": 14.774,
+          "close": 16.1,
+          "change_pct": 1.96,
+          "deviation": 8.97,
+          "above_streak": 10,
           "below_streak": 0,
           "deviation_alert": null
         },
@@ -4347,13 +4347,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-11",
-          "open": 860.105,
-          "high": 865.967,
-          "low": 850.58,
-          "close": 858.494
-        },
         {
           "date": "2026-08-12",
           "open": 859.883,
@@ -4976,16 +4969,23 @@
           "high": 796.695,
           "low": 773.931,
           "close": 778.193
+        },
+        {
+          "date": "2026-12-23",
+          "open": 774.846,
+          "high": 777.826,
+          "low": 755.65,
+          "close": 758.787
         }
       ]
     },
     {
       "name": "人形机器人",
       "ths_code": "309119",
-      "status": "bullish",
-      "ma20": 2094.96,
-      "close": 2183.45,
-      "deviation": 4.22,
+      "status": "tangle",
+      "ma20": 2107.34,
+      "close": 2114.38,
+      "deviation": 0.33,
       "stock_count": 50,
       "status_counts": {
         "above": 33,
@@ -5595,13 +5595,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-11",
-          "open": 2366.683,
-          "high": 2404.216,
-          "low": 2342.183,
-          "close": 2383.475
-        },
         {
           "date": "2026-08-12",
           "open": 2382.497,
@@ -6224,6 +6217,13 @@
           "high": 2246.536,
           "low": 2178.402,
           "close": 2183.455
+        },
+        {
+          "date": "2026-12-23",
+          "open": 2177.817,
+          "high": 2191.915,
+          "low": 2100.992,
+          "close": 2114.381
         }
       ]
     },
@@ -6231,15 +6231,15 @@
       "name": "商业航天",
       "ths_code": "309130",
       "status": "tangle",
-      "ma20": 1762.74,
-      "close": 1778.66,
-      "deviation": 0.9,
-      "stock_count": 49,
+      "ma20": 1769.76,
+      "close": 1722.62,
+      "deviation": -2.66,
+      "stock_count": 50,
       "status_counts": {
         "tangle": 14,
         "above": 28,
         "breakout_up": 3,
-        "excluded": 3,
+        "excluded": 4,
         "below_d2": 1
       },
       "stocks": [
@@ -6493,6 +6493,18 @@
           "deviation": 1.08,
           "above_streak": 0,
           "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "300786",
+          "name": "国林科技",
+          "status": "excluded",
+          "ma20": 12.747,
+          "close": 11.75,
+          "change_pct": 0.95,
+          "deviation": -7.83,
+          "above_streak": 0,
+          "below_streak": 8,
           "deviation_alert": null
         },
         {
@@ -6833,13 +6845,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-11",
-          "open": 2120.567,
-          "high": 2141.617,
-          "low": 2098.961,
-          "close": 2120.332
-        },
         {
           "date": "2026-08-12",
           "open": 2120.866,
@@ -7462,6 +7467,13 @@
           "high": 1825.491,
           "low": 1775.376,
           "close": 1778.658
+        },
+        {
+          "date": "2026-12-23",
+          "open": 1774.084,
+          "high": 1784.254,
+          "low": 1714.957,
+          "close": 1722.615
         }
       ]
     }
