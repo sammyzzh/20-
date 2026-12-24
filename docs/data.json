@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 16:10",
+  "updated_at": "2026-12-24 23:38",
   "trade_date": "2026-12-24",
   "sectors": [
     {
@@ -1256,9 +1256,9 @@
       "name": "算力",
       "ths_code": "308828",
       "status": "bearish",
-      "ma20": 1856.73,
-      "close": 1776.74,
-      "deviation": -4.31,
+      "ma20": 1864.24,
+      "close": 1789.52,
+      "deviation": -4.01,
       "stock_count": 50,
       "status_counts": {
         "breakout_up": 9,
@@ -1870,13 +1870,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-12",
-          "open": 2181.439,
-          "high": 2206.563,
-          "low": 2171.762,
-          "close": 2205.249
-        },
         {
           "date": "2026-08-13",
           "open": 2226.991,
@@ -2499,6 +2492,13 @@
           "high": 1834.595,
           "low": 1769.946,
           "close": 1776.742
+        },
+        {
+          "date": "2026-12-24",
+          "open": 1786.152,
+          "high": 1807.491,
+          "low": 1778.591,
+          "close": 1789.521
         }
       ]
     },
@@ -2506,9 +2506,9 @@
       "name": "芯片",
       "ths_code": "301085",
       "status": "bearish",
-      "ma20": 3993.86,
-      "close": 3834.22,
-      "deviation": -4.0,
+      "ma20": 4012.86,
+      "close": 3871.91,
+      "deviation": -3.51,
       "stock_count": 50,
       "status_counts": {
         "breakout_up": 16,
@@ -3120,13 +3120,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-12",
-          "open": 4865.771,
-          "high": 4959.009,
-          "low": 4857.157,
-          "close": 4948.726
-        },
         {
           "date": "2026-08-13",
           "open": 4996.227,
@@ -3749,6 +3742,13 @@
           "high": 3977.54,
           "low": 3816.977,
           "close": 3834.215
+        },
+        {
+          "date": "2026-12-24",
+          "open": 3851.864,
+          "high": 3912.584,
+          "low": 3824.614,
+          "close": 3871.913
         }
       ]
     },
@@ -3756,9 +3756,9 @@
       "name": "AI应用",
       "ths_code": "309264",
       "status": "tangle",
-      "ma20": 771.03,
-      "close": 758.79,
-      "deviation": -1.59,
+      "ma20": 774.65,
+      "close": 765.82,
+      "deviation": -1.14,
       "stock_count": 50,
       "status_counts": {
         "above": 25,
@@ -4239,10 +4239,10 @@
           "code": "300380",
           "name": "安硕信息",
           "status": "breakout_up",
-          "ma20": 24.872,
+          "ma20": 24.881,
           "close": 25.92,
           "change_pct": 4.1,
-          "deviation": 4.21,
+          "deviation": 4.18,
           "above_streak": 1,
           "below_streak": 0,
           "deviation_alert": null
@@ -4287,10 +4287,10 @@
           "code": "300124",
           "name": "汇川技术",
           "status": "above",
-          "ma20": 56.011,
+          "ma20": 56.116,
           "close": 60.22,
           "change_pct": 3.99,
-          "deviation": 7.51,
+          "deviation": 7.31,
           "above_streak": 9,
           "below_streak": 0,
           "deviation_alert": null
@@ -4369,13 +4369,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-12",
-          "open": 859.883,
-          "high": 871.195,
-          "low": 856.485,
-          "close": 867.147
-        },
         {
           "date": "2026-08-13",
           "open": 869.261,
@@ -4998,6 +4991,13 @@
           "high": 777.826,
           "low": 755.65,
           "close": 758.787
+        },
+        {
+          "date": "2026-12-24",
+          "open": 762.473,
+          "high": 770.359,
+          "low": 760.648,
+          "close": 765.819
         }
       ]
     },
@@ -5005,9 +5005,9 @@
       "name": "人形机器人",
       "ths_code": "309119",
       "status": "tangle",
-      "ma20": 2107.34,
-      "close": 2114.38,
-      "deviation": 0.33,
+      "ma20": 2124.23,
+      "close": 2184.16,
+      "deviation": 2.82,
       "stock_count": 50,
       "status_counts": {
         "above": 30,
@@ -5331,10 +5331,10 @@
           "code": "000837",
           "name": "秦川机床",
           "status": "above",
-          "ma20": 10.203,
+          "ma20": 10.23,
           "close": 12.43,
           "change_pct": 10.0,
-          "deviation": 21.83,
+          "deviation": 21.51,
           "above_streak": 13,
           "below_streak": 0,
           "deviation_alert": null
@@ -5427,10 +5427,10 @@
           "code": "603270",
           "name": "金帝股份",
           "status": "above",
-          "ma20": 30.023,
+          "ma20": 30.048,
           "close": 33.24,
           "change_pct": 9.99,
-          "deviation": 10.72,
+          "deviation": 10.62,
           "above_streak": 19,
           "below_streak": 0,
           "deviation_alert": null
@@ -5617,13 +5617,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-12",
-          "open": 2382.497,
-          "high": 2416.464,
-          "low": 2380.089,
-          "close": 2414.94
-        },
         {
           "date": "2026-08-13",
           "open": 2427.901,
@@ -6246,6 +6239,13 @@
           "high": 2191.915,
           "low": 2100.992,
           "close": 2114.381
+        },
+        {
+          "date": "2026-12-24",
+          "open": 2124.974,
+          "high": 2209.672,
+          "low": 2116.113,
+          "close": 2184.16
         }
       ]
     },
@@ -6253,9 +6253,9 @@
       "name": "商业航天",
       "ths_code": "309130",
       "status": "tangle",
-      "ma20": 1769.76,
-      "close": 1722.62,
-      "deviation": -2.66,
+      "ma20": 1777.72,
+      "close": 1739.99,
+      "deviation": -2.12,
       "stock_count": 50,
       "status_counts": {
         "breakout_up": 9,
@@ -6341,10 +6341,10 @@
           "code": "603270",
           "name": "金帝股份",
           "status": "above",
-          "ma20": 30.023,
+          "ma20": 30.048,
           "close": 33.24,
           "change_pct": 9.99,
-          "deviation": 10.72,
+          "deviation": 10.62,
           "above_streak": 19,
           "below_streak": 0,
           "deviation_alert": null
@@ -6785,10 +6785,10 @@
           "code": "300124",
           "name": "汇川技术",
           "status": "above",
-          "ma20": 56.011,
+          "ma20": 56.116,
           "close": 60.22,
           "change_pct": 3.99,
-          "deviation": 7.51,
+          "deviation": 7.31,
           "above_streak": 9,
           "below_streak": 0,
           "deviation_alert": null
@@ -6867,13 +6867,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-12",
-          "open": 2120.866,
-          "high": 2156.082,
-          "low": 2117.848,
-          "close": 2155.126
-        },
         {
           "date": "2026-08-13",
           "open": 2170.614,
@@ -7496,6 +7489,13 @@
           "high": 1784.254,
           "low": 1714.957,
           "close": 1722.615
+        },
+        {
+          "date": "2026-12-24",
+          "open": 1729.338,
+          "high": 1758.79,
+          "low": 1720.805,
+          "close": 1739.987
         }
       ]
     }
