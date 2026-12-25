@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-25 23:38",
-  "trade_date": "2026-12-25",
+  "updated_at": "2026-12-26 05:34",
+  "trade_date": "2026-12-26",
   "sectors": [
     {
       "name": "小金属",
       "ths_code": "300809",
       "status": "tangle",
-      "ma20": 2734.92,
-      "close": 2693.15,
-      "deviation": -1.53,
+      "ma20": 2734.31,
+      "close": 2662.78,
+      "deviation": -2.62,
       "stock_count": 50,
       "status_counts": {
         "breakout_up": 9,
@@ -619,13 +619,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-13",
-          "open": 3638.784,
-          "high": 3638.784,
-          "low": 3543.227,
-          "close": 3543.298
-        },
         {
           "date": "2026-08-14",
           "open": 3541.132,
@@ -1248,6 +1241,13 @@
           "high": 2708.49,
           "low": 2664.17,
           "close": 2693.15
+        },
+        {
+          "date": "2026-12-25",
+          "open": 2691.519,
+          "high": 2731.579,
+          "low": 2658.087,
+          "close": 2662.775
         }
       ]
     },
@@ -4993,10 +4993,10 @@
       "ma20": 2127.27,
       "close": 2090.39,
       "deviation": -1.73,
-      "stock_count": 50,
+      "stock_count": 49,
       "status_counts": {
         "excluded": 4,
-        "above": 32,
+        "above": 31,
         "tangle": 11,
         "breakout_up": 2,
         "below_d2": 1
@@ -5479,18 +5479,6 @@
           "change_pct": 0.13,
           "deviation": -1.02,
           "above_streak": 0,
-          "below_streak": 0,
-          "deviation_alert": null
-        },
-        {
-          "code": "603009",
-          "name": "北特科技",
-          "status": "above",
-          "ma20": 67.93,
-          "close": 79.3,
-          "change_pct": 0.11,
-          "deviation": 16.74,
-          "above_streak": 20,
           "below_streak": 0,
           "deviation_alert": null
         },
@@ -6243,13 +6231,12 @@
       "ma20": 1775.54,
       "close": 1682.07,
       "deviation": -5.26,
-      "stock_count": 50,
+      "stock_count": 49,
       "status_counts": {
         "above": 20,
         "tangle": 18,
         "breakout_up": 5,
-        "excluded": 6,
-        "below_d2": 1
+        "excluded": 6
       },
       "stocks": [
         {
@@ -6754,18 +6741,6 @@
           "deviation": 2.43,
           "above_streak": 0,
           "below_streak": 0,
-          "deviation_alert": null
-        },
-        {
-          "code": "600685",
-          "name": "中船防务",
-          "status": "below_d2",
-          "ma20": 24.135,
-          "close": 23.07,
-          "change_pct": 0.39,
-          "deviation": -4.41,
-          "above_streak": 0,
-          "below_streak": 2,
           "deviation_alert": null
         },
         {
